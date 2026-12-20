@@ -1,92 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-label="Tech stack: AI/ML, deep learning frameworks, MLOps and cloud, programming, tools">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Tech stack shown as a model summary: AI/ML, frameworks, MLOps and cloud, programming, tools">
   <style>
-    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
     .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
-    .row text:not(.s):not(.m){font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif;font-size:16px;font-weight:600;text-anchor:middle}
-    .sweep{stroke-dasharray:90 1400;animation:sweep 4s linear infinite}
-    @keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
-    .row{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
-    @keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-    .tile{animation:pulse 3s ease-in-out infinite}
-    @keyframes pulse{50%{fill-opacity:.55}}
-    .orb{animation:drift 12s ease-in-out infinite}
-    @keyframes drift{50%{transform:translate(-50px,40px)}}
+    .bl{animation:bl 1.2s steps(1) infinite}
+    @keyframes bl{50%{opacity:0}}
+    .cn{animation:cn 2.4s ease-in-out infinite}
+    @keyframes cn{50%{opacity:.35}}
+    .sw{stroke-dasharray:120 2000;animation:sw 5s linear infinite}
+    @keyframes sw{from{stroke-dashoffset:1300}to{stroke-dashoffset:0}}
+    .in{animation:in .7s ease-out both}
+    @keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+    .gl{animation:gl 3.2s steps(1) infinite}
+    @keyframes gl{0%,90%{opacity:0;transform:none}91%{opacity:.85;transform:translate(5px,-2px)}93%{opacity:.85;transform:translate(-4px,2px)}95%{opacity:.6;transform:translate(3px,0)}97%,100%{opacity:0;transform:none}}
+    .fd{stroke-dasharray:6 10;animation:fd 1s linear infinite}
+    @keyframes fd{to{stroke-dashoffset:-16}}
   </style>
   <defs>
-    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
-    <linearGradient id="hl" x1="270" y1="0" x2="1196" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#10B981" stop-opacity=".7"/><stop offset=".6" stop-color="#3B82F6" stop-opacity=".35"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1A33"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
-    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
-    <radialGradient id="orb"><stop offset="0" stop-color="#10B981" stop-opacity=".22"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
-    <clipPath id="clip"><rect x="2" y="76" width="1196" height="510" rx="22"/></clipPath>
-    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#047857" flood-opacity=".25"/></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A3E635" stroke-opacity=".06"/></pattern>
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A3E635" stop-opacity="0"/><stop offset="1" stop-color="#A3E635" stop-opacity=".1"/></linearGradient>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#05070A" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity=".6"/></radialGradient>
+    <clipPath id="pc"><rect width="1200" height="600" rx="6"/></clipPath>
   </defs>
-
-  <text x="4" y="40" class="m" font-size="20" font-weight="700" fill="#10B981">04</text>
-  <text x="34" y="40" class="m" font-size="20" fill="#3B82F6">/</text>
-  <text x="58" y="42" class="s" font-size="31" font-weight="800" fill="url(#hg)">Tech Stack</text>
-  <line x1="270" y1="31" x2="1196" y2="31" stroke="url(#hl)" stroke-width="2"/>
-  <line class="sweep" x1="270" y1="31" x2="1196" y2="31" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
-
-  <g filter="url(#sh)"><rect x="2" y="76" width="1196" height="510" rx="22" fill="url(#bg)"/></g>
-  <g clip-path="url(#clip)"><circle class="orb" cx="1050" cy="160" r="320" fill="url(#orb)"/></g>
-  <rect x="2" y="76" width="1196" height="510" rx="22" fill="none" stroke="url(#frame)" stroke-width="1.5" stroke-opacity=".8"/>
-  <line x1="330" y1="96" x2="330" y2="566" stroke="#1C2347"/>
-  <g class="row" style="animation-delay:0.00s">
-    <rect class="tile" x="30" y="129" width="52" height="52" rx="14" fill="#10B981" style="animation-delay:-0.0s"/>
-    <path d="M56 142.0l3.5 9.5 9.5 3.5-9.5 3.5-3.5 9.5-3.5-9.5-9.5-3.5 9.5-3.5z" fill="#fff"/>
-    <text x="100" y="152" class="s" font-size="19" font-weight="700" fill="#F1F5F9">AI / ML</text>
-    <text x="100" y="175" class="m" font-size="13" fill="#64748B">models · vision</text>
-    <rect x="360" y="114" width="186" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="453" y="138" fill="#6EE7B7">Machine Learning</text>
-    <rect x="556" y="114" width="158" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="635" y="138" fill="#6EE7B7">Deep Learning</text>
-    <rect x="724" y="114" width="175" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="812" y="138" fill="#6EE7B7">Computer Vision</text>
-    <rect x="909" y="114" width="65" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="941" y="138" fill="#6EE7B7">CNN</text>
-    <rect x="360" y="160" width="208" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="464" y="184" fill="#6EE7B7">Image Classification</text>
+  <rect width="1200" height="600" rx="6" fill="#05070A"/>
+  <g clip-path="url(#pc)">
+    <rect width="1200" height="600" fill="url(#grid)"/>
+    <rect y="-90" width="1200" height="90" fill="url(#scanG)"><animateTransform attributeName="transform" type="translate" values="0 0;0 690" dur="6s" repeatCount="indefinite"/></rect>
+    <rect width="1200" height="600" fill="url(#vig)"/>
   </g>
-  <line x1="30" y1="214" x2="1170" y2="214" stroke="#1C2347"/>
-  <g class="row" style="animation-delay:0.12s">
-    <rect class="tile" x="30" y="232" width="52" height="52" rx="14" fill="#F472B6" style="animation-delay:-0.5s"/>
-    <g fill="#fff"><rect x="46" y="259.0" width="5" height="10" rx="1.5"/><rect x="53.5" y="253.0" width="5" height="16" rx="1.5"/><rect x="61" y="247.0" width="5" height="22" rx="1.5"/></g>
-    <text x="100" y="255" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Frameworks</text>
-    <text x="100" y="278" class="m" font-size="13" fill="#64748B">libraries I build with</text>
-    <rect x="360" y="240" width="128" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="424" y="264" fill="#F9A8D4">TensorFlow</text>
-    <rect x="498" y="240" width="77" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="536" y="264" fill="#F9A8D4">Keras</text>
-    <rect x="585" y="240" width="97" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="634" y="264" fill="#F9A8D4">OpenCV</text>
-    <rect x="692" y="240" width="90" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="737" y="264" fill="#F9A8D4">NumPy</text>
-    <rect x="792" y="240" width="118" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="851" y="264" fill="#F9A8D4">Matplotlib</text>
+  <rect x=".75" y=".75" width="1198.5" height="598.5" rx="6" fill="none" stroke="#1F2A22" stroke-width="1.5"/>
+  <g class="cn" fill="none" stroke="#A3E635" stroke-width="3" stroke-linecap="square">
+    <path d="M12 40V12H40"/><path d="M1160 12H1188V40"/><path d="M12 560V588H40"/><path d="M1160 588H1188V560"/>
   </g>
-  <line x1="30" y1="302" x2="1170" y2="302" stroke="#1C2347"/>
-  <g class="row" style="animation-delay:0.24s">
-    <rect class="tile" x="30" y="320" width="52" height="52" rx="14" fill="#3B82F6" style="animation-delay:-1.0s"/>
-    <path d="M48 353.0h14a6 6 0 0 0 0-12 8.5 8.5 0 0 0-16.4-1.8A6 6 0 0 0 48 353.0z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
-    <text x="100" y="343" class="s" font-size="19" font-weight="700" fill="#F1F5F9">MLOps &amp; Cloud</text>
-    <text x="100" y="366" class="m" font-size="13" fill="#64748B">train · deploy · operate</text>
-    <rect x="360" y="328" width="168" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="444" y="352" fill="#93C5FD">Microsoft Azure</text>
-    <rect x="538" y="328" width="110" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="593" y="352" fill="#93C5FD">Azure ML</text>
-    <rect x="658" y="328" width="86" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="701" y="352" fill="#93C5FD">MLOps</text>
-    <rect x="754" y="328" width="114" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="811" y="352" fill="#93C5FD">GenAIOps</text>
-    <rect x="878" y="328" width="75" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="916" y="352" fill="#93C5FD">Bicep</text>
+  <text x="40" y="53" class="m" font-size="16" font-weight="700" fill="#A3E635">[ 03 ]</text>
+  <text x="122" y="54" class="m" font-size="26" font-weight="800" fill="#FFFFFF" letter-spacing="1">TECH_STACK</text>
+  <circle class="bl" cx="1035" cy="48" r="4.5" fill="#A3E635"/>
+  <text x="1160" y="53" class="m" font-size="13" fill="#9CA3AF" text-anchor="end" letter-spacing="1">model.summary()</text>
+  <line x1="40" y1="76" x2="1160" y2="76" stroke="#1F2A22" stroke-width="1.5"/>
+  <line class="sw" x1="40" y1="76" x2="1160" y2="76" stroke="#A3E635" stroke-width="2"/>
+  <text x="68" y="118" class="m" font-size="13" fill="#9CA3AF" letter-spacing="2">LAYER (TYPE)</text>
+  <text x="330" y="118" class="m" font-size="13" fill="#9CA3AF" letter-spacing="2">UNITS</text>
+  <line x1="40" y1="132" x2="1160" y2="132" stroke="#A3E635" stroke-opacity=".5" stroke-width="1.5"/>
+  <line class="fd" x1="44" y1="160" x2="44" y2="456" stroke="#A3E635" stroke-opacity=".6" stroke-width="2"/>
+  <g class="in" style="animation-delay:0.00s">
+    <rect x="38" y="154" width="12" height="12" fill="#A3E635"/>
+    <text x="68" y="166" class="m" font-size="18" font-weight="800" fill="#A3E635">ai_ml</text>
+    <text x="68" y="188" class="m" font-size="13" fill="#6B7280">(Dense)</text>
+    <rect x="330" y="146" width="156" height="32" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="408" y="167.04" class="m" font-size="14" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">MACHINE LEARNING</text>
+    <rect x="494" y="146" width="131" height="32" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="559.5" y="167.04" class="m" font-size="14" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">DEEP LEARNING</text>
+    <rect x="633" y="146" width="148" height="32" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="707" y="167.04" class="m" font-size="14" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">COMPUTER VISION</text>
+    <rect x="789" y="146" width="47" height="32" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="812.5" y="167.04" class="m" font-size="14" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">CNN</text>
+    <rect x="844" y="146" width="190" height="32" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="939" y="167.04" class="m" font-size="14" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">IMAGE CLASSIFICATION</text>
   </g>
-  <line x1="30" y1="390" x2="1170" y2="390" stroke="#1C2347"/>
-  <g class="row" style="animation-delay:0.36s">
-    <rect class="tile" x="30" y="408" width="52" height="52" rx="14" fill="#FBBF24" style="animation-delay:-1.5s"/>
-    <path d="M50 426.0l-7 8 7 8M62 426.0l7 8-7 8M58.5 425.0l-5 18" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="100" y="431" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Programming</text>
-    <text x="100" y="454" class="m" font-size="13" fill="#64748B">core skills</text>
-    <rect x="360" y="416" width="90" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="405" y="440" fill="#FCD34D">Python</text>
-    <rect x="460" y="416" width="65" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="492" y="440" fill="#FCD34D">OOP</text>
-    <rect x="535" y="416" width="145" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="607" y="440" fill="#FCD34D">File Handling</text>
-    <rect x="690" y="416" width="170" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="775" y="440" fill="#FCD34D">Input Validation</text>
+  <line x1="68" y1="210" x2="1160" y2="210" stroke="#1F2A22" stroke-dasharray="3 5"/>
+  <g class="in" style="animation-delay:0.15s">
+    <rect x="38" y="228" width="12" height="12" fill="#E879F9"/>
+    <text x="68" y="240" class="m" font-size="18" font-weight="800" fill="#E879F9">frameworks</text>
+    <text x="68" y="262" class="m" font-size="13" fill="#6B7280">(Conv2D)</text>
+    <rect x="330" y="220" width="106" height="32" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="383" y="241.04" class="m" font-size="14" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">TENSORFLOW</text>
+    <rect x="444" y="220" width="64" height="32" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="476" y="241.04" class="m" font-size="14" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">KERAS</text>
+    <rect x="516" y="220" width="72" height="32" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="552" y="241.04" class="m" font-size="14" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">OPENCV</text>
+    <rect x="596" y="220" width="64" height="32" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="628" y="241.04" class="m" font-size="14" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">NUMPY</text>
+    <rect x="668" y="220" width="106" height="32" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="721" y="241.04" class="m" font-size="14" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">MATPLOTLIB</text>
   </g>
-  <line x1="30" y1="478" x2="1170" y2="478" stroke="#1C2347"/>
-  <g class="row" style="animation-delay:0.48s">
-    <rect class="tile" x="30" y="496" width="52" height="52" rx="14" fill="#60A5FA" style="animation-delay:-2.0s"/>
-    <g fill="none" stroke="#fff" stroke-width="2.4"><rect x="45" y="511.0" width="22" height="9" rx="2.5"/><rect x="45" y="524.0" width="22" height="9" rx="2.5"/></g>
-    <text x="100" y="519" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Tools</text>
-    <text x="100" y="542" class="m" font-size="13" fill="#64748B">workspace</text>
-    <rect x="360" y="504" width="145" height="36" rx="10" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".55"/><text x="432" y="528" fill="#BFDBFE">Google Colab</text>
-    <rect x="515" y="504" width="184" height="36" rx="10" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".55"/><text x="607" y="528" fill="#BFDBFE">Jupyter Notebook</text>
-    <rect x="709" y="504" width="52" height="36" rx="10" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".55"/><text x="735" y="528" fill="#BFDBFE">Git</text>
-    <rect x="772" y="504" width="89" height="36" rx="10" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".55"/><text x="816" y="528" fill="#BFDBFE">GitHub</text>
+  <line x1="68" y1="284" x2="1160" y2="284" stroke="#1F2A22" stroke-dasharray="3 5"/>
+  <g class="in" style="animation-delay:0.30s">
+    <rect x="38" y="302" width="12" height="12" fill="#FACC15"/>
+    <text x="68" y="314" class="m" font-size="18" font-weight="800" fill="#FACC15">mlops_cloud</text>
+    <text x="68" y="336" class="m" font-size="13" fill="#6B7280">(Dense)</text>
+    <rect x="330" y="294" width="148" height="32" fill="#FACC15" fill-opacity=".08" stroke="#FACC15" stroke-opacity=".8"/><text x="404" y="315.04" class="m" font-size="14" font-weight="700" fill="#FACC15" text-anchor="middle" letter-spacing=".5">MICROSOFT AZURE</text>
+    <rect x="486" y="294" width="89" height="32" fill="#FACC15" fill-opacity=".08" stroke="#FACC15" stroke-opacity=".8"/><text x="530.5" y="315.04" class="m" font-size="14" font-weight="700" fill="#FACC15" text-anchor="middle" letter-spacing=".5">AZURE ML</text>
+    <rect x="583" y="294" width="64" height="32" fill="#FACC15" fill-opacity=".08" stroke="#FACC15" stroke-opacity=".8"/><text x="615" y="315.04" class="m" font-size="14" font-weight="700" fill="#FACC15" text-anchor="middle" letter-spacing=".5">MLOPS</text>
+    <rect x="655" y="294" width="89" height="32" fill="#FACC15" fill-opacity=".08" stroke="#FACC15" stroke-opacity=".8"/><text x="699.5" y="315.04" class="m" font-size="14" font-weight="700" fill="#FACC15" text-anchor="middle" letter-spacing=".5">GENAIOPS</text>
+    <rect x="752" y="294" width="64" height="32" fill="#FACC15" fill-opacity=".08" stroke="#FACC15" stroke-opacity=".8"/><text x="784" y="315.04" class="m" font-size="14" font-weight="700" fill="#FACC15" text-anchor="middle" letter-spacing=".5">BICEP</text>
   </g>
+  <line x1="68" y1="358" x2="1160" y2="358" stroke="#1F2A22" stroke-dasharray="3 5"/>
+  <g class="in" style="animation-delay:0.45s">
+    <rect x="38" y="376" width="12" height="12" fill="#A3E635"/>
+    <text x="68" y="388" class="m" font-size="18" font-weight="800" fill="#A3E635">programming</text>
+    <text x="68" y="410" class="m" font-size="13" fill="#6B7280">(Input)</text>
+    <rect x="330" y="368" width="72" height="32" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="366" y="389.04" class="m" font-size="14" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">PYTHON</text>
+    <rect x="410" y="368" width="47" height="32" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="433.5" y="389.04" class="m" font-size="14" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">OOP</text>
+    <rect x="465" y="368" width="131" height="32" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="530.5" y="389.04" class="m" font-size="14" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">FILE HANDLING</text>
+    <rect x="604" y="368" width="156" height="32" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="682" y="389.04" class="m" font-size="14" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">INPUT VALIDATION</text>
+  </g>
+  <line x1="68" y1="432" x2="1160" y2="432" stroke="#1F2A22" stroke-dasharray="3 5"/>
+  <g class="in" style="animation-delay:0.60s">
+    <rect x="38" y="450" width="12" height="12" fill="#E879F9"/>
+    <text x="68" y="462" class="m" font-size="18" font-weight="800" fill="#E879F9">tools</text>
+    <text x="68" y="484" class="m" font-size="13" fill="#6B7280">(Output)</text>
+    <rect x="330" y="442" width="123" height="32" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="391.5" y="463.04" class="m" font-size="14" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">GOOGLE COLAB</text>
+    <rect x="461" y="442" width="156" height="32" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="539" y="463.04" class="m" font-size="14" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">JUPYTER NOTEBOOK</text>
+    <rect x="625" y="442" width="47" height="32" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="648.5" y="463.04" class="m" font-size="14" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">GIT</text>
+    <rect x="680" y="442" width="72" height="32" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="716" y="463.04" class="m" font-size="14" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">GITHUB</text>
+  </g>
+  <line x1="40" y1="516" x2="1160" y2="516" stroke="#A3E635" stroke-opacity=".5" stroke-width="1.5"/>
+  <text x="40" y="552" class="m" font-size="15" fill="#E5E7EB">Total skills: <tspan fill="#A3E635" font-weight="800">23</tspan>   ·   Trainable: <tspan fill="#A3E635" font-weight="800">all</tspan>   ·   Non-trainable: <tspan fill="#E879F9" font-weight="800">0</tspan></text>
 </svg>
