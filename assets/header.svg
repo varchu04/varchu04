@@ -1,124 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Akshat Shaurya - Aspiring AI/ML Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Akshat Shaurya: aspiring AI/ML engineer, computer vision, Python">
   <style>
-    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
     .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
-    .orb{animation:drift 10s ease-in-out infinite}
-    .o2{animation-duration:14s;animation-direction:reverse}
-    @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,25px)}}
-    .spin{transform-origin:960px 210px;animation:spin 45s linear infinite}
-    .spinr{transform-origin:960px 210px;animation:spin 70s linear infinite reverse}
-    @keyframes spin{to{transform:rotate(360deg)}}
-    .sig{stroke-dasharray:12 188;animation:flow 2.8s linear infinite}
-    @keyframes flow{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
-    .halo{transform-box:fill-box;transform-origin:center;animation:halo 2.6s ease-in-out infinite}
-    @keyframes halo{0%,100%{transform:scale(.6);opacity:.1}50%{transform:scale(1.35);opacity:.5}}
-    .live{animation:blink 1.6s ease-in-out infinite}
-    @keyframes blink{50%{opacity:.25}}
-    .bob{transform-box:fill-box;transform-origin:center;animation:bob 7s ease-in-out infinite}
-    @keyframes bob{50%{transform:translateY(-14px) rotate(30deg)}}
-    .up{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
-    @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    .bl{animation:bl 1.2s steps(1) infinite}
+    @keyframes bl{50%{opacity:0}}
+    .cn{animation:cn 2.4s ease-in-out infinite}
+    @keyframes cn{50%{opacity:.35}}
+    .sw{stroke-dasharray:120 2000;animation:sw 5s linear infinite}
+    @keyframes sw{from{stroke-dashoffset:1300}to{stroke-dashoffset:0}}
+    .in{animation:in .7s ease-out both}
+    @keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+    .gl{animation:gl 3.2s steps(1) infinite}
+    @keyframes gl{0%,90%{opacity:0;transform:none}91%{opacity:.85;transform:translate(5px,-2px)}93%{opacity:.85;transform:translate(-4px,2px)}95%{opacity:.6;transform:translate(3px,0)}97%,100%{opacity:0;transform:none}}
+    .rot{transform-origin:930px 250px;animation:rot 40s linear infinite}
+    .rotr{transform-origin:930px 250px;animation:rot 26s linear infinite reverse}
+    @keyframes rot{to{transform:rotate(360deg)}}
+    .pp{transform-box:fill-box;transform-origin:center;animation:pp 3s ease-in-out infinite}
+    @keyframes pp{50%{transform:scale(.82)}}
+    .dash{animation:da 1.6s linear infinite}
+    @keyframes da{to{stroke-dashoffset:-32}}
+    .fl{animation:fl 6s ease-in-out infinite}
+    @keyframes fl{50%{transform:translateY(-10px)}}
   </style>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1020"/>
-      <stop offset=".55" stop-color="#0E1A33"/>
-      <stop offset="1" stop-color="#081A2B"/>
-    </linearGradient>
-    <linearGradient id="name" x1="70" y1="0" x2="740" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
-      <stop offset="0" stop-color="#6EE7B7"/>
-      <stop offset=".45" stop-color="#60A5FA"/>
-      <stop offset="1" stop-color="#F472B6"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;670 0;0 0" dur="9s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#10B981"/>
-      <stop offset="1" stop-color="#60A5FA"/>
-    </linearGradient>
-    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#10B981" stop-opacity=".9"/>
-      <stop offset=".5" stop-color="#60A5FA" stop-opacity=".25"/>
-      <stop offset="1" stop-color="#F472B6" stop-opacity=".8"/>
-    </linearGradient>
-    <radialGradient id="orbV"><stop offset="0" stop-color="#10B981" stop-opacity=".55"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
-    <radialGradient id="orbC"><stop offset="0" stop-color="#3B82F6" stop-opacity=".45"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
-    <radialGradient id="orbP"><stop offset="0" stop-color="#EC4899" stop-opacity=".3"/><stop offset="1" stop-color="#EC4899" stop-opacity="0"/></radialGradient>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#FFFFFF" fill-opacity=".07"/></pattern>
-    <clipPath id="clip"><rect width="1200" height="420" rx="26"/></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A3E635" stroke-opacity=".06"/></pattern>
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A3E635" stop-opacity="0"/><stop offset="1" stop-color="#A3E635" stop-opacity=".1"/></linearGradient>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#05070A" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity=".6"/></radialGradient>
+    <clipPath id="pc"><rect width="1200" height="480" rx="6"/></clipPath>
+    <linearGradient id="nm" x1="80" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#A3E635"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+    <radialGradient id="pupil"><stop offset="0" stop-color="#E879F9"/><stop offset=".55" stop-color="#701A75"/><stop offset="1" stop-color="#05070A"/></radialGradient>
   </defs>
+  <rect width="1200" height="480" rx="6" fill="#05070A"/>
+  <g clip-path="url(#pc)">
+    <rect width="1200" height="480" fill="url(#grid)"/>
+    <rect y="-90" width="1200" height="90" fill="url(#scanG)"><animateTransform attributeName="transform" type="translate" values="0 0;0 570" dur="5s" repeatCount="indefinite"/></rect>
+    <rect width="1200" height="480" fill="url(#vig)"/>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="478.5" rx="6" fill="none" stroke="#1F2A22" stroke-width="1.5"/>
+  <g class="cn" fill="none" stroke="#A3E635" stroke-width="3" stroke-linecap="square">
+    <path d="M12 40V12H40"/><path d="M1160 12H1188V40"/><path d="M12 440V468H40"/><path d="M1160 468H1188V440"/>
+  </g>
+  <circle class="bl" cx="46" cy="46" r="6" fill="#F43F5E"/>
+  <text x="60" y="51" class="m" font-size="14" font-weight="800" fill="#F43F5E" letter-spacing="2">REC</text>
+  <text x="110" y="51" class="m" font-size="13" fill="#6B7280" letter-spacing="1">CAM_01 // varchu04</text>
+  <text x="1160" y="51" class="m" font-size="13" fill="#6B7280" text-anchor="end" letter-spacing="1">MODEL: akshat_v1  ·  STATUS: <tspan fill="#A3E635">TRAINING</tspan></text>
 
-  <rect width="1200" height="420" rx="26" fill="url(#bg)"/>
-  <g clip-path="url(#clip)">
-    <rect width="1200" height="420" fill="url(#dots)"/>
-    <circle class="orb" cx="170" cy="60" r="260" fill="url(#orbV)"/>
-    <circle class="orb o2" cx="1060" cy="400" r="280" fill="url(#orbC)"/>
-    <circle class="orb" cx="640" cy="430" r="200" fill="url(#orbP)" style="animation-duration:12s"/>
-
-    <!-- floating shapes -->
-    <polygon class="bob" points="700,52 715,61 715,79 700,88 685,79 685,61" fill="none" stroke="#60A5FA" stroke-opacity=".55" stroke-width="2"/>
-    <g class="bob" style="animation-delay:-3s" stroke="#F472B6" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round"><path d="M752 300v20M742 310h20"/></g>
-    <rect class="bob" style="animation-delay:-5s" x="735" y="340" width="18" height="18" rx="4" fill="none" stroke="#34D399" stroke-opacity=".6" stroke-width="2"/>
-    <circle class="bob" style="animation-delay:-2s" cx="1160" cy="44" r="9" fill="none" stroke="#60A5FA" stroke-opacity=".5" stroke-width="2"/>
-
-    <!-- neural network -->
-    <circle class="spin" cx="960" cy="210" r="172" fill="none" stroke="#60A5FA" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="3 11"/>
-    <circle class="spinr" cx="960" cy="210" r="140" fill="none" stroke="#10B981" stroke-opacity=".18" stroke-width="1" stroke-dasharray="40 18"/>
-    <g stroke="#10B981" stroke-opacity=".28" stroke-width="1.4" fill="none">
-      <path d="M830 140L960 100M830 140L960 175M830 140L960 245M830 140L960 320M830 210L960 100M830 210L960 175M830 210L960 245M830 210L960 320M830 280L960 100M830 280L960 175M830 280L960 245M830 280L960 320"/>
-      <path d="M960 100L1090 170M960 100L1090 250M960 175L1090 170M960 175L1090 250M960 245L1090 170M960 245L1090 250M960 320L1090 170M960 320L1090 250"/>
-    </g>
-    <g stroke="url(#edge)" stroke-width="3" stroke-linecap="round" fill="none">
-      <path class="sig" d="M830 140L960 175"/>
-      <path class="sig" d="M830 210L960 100" style="animation-delay:-.9s"/>
-      <path class="sig" d="M830 280L960 245" style="animation-delay:-1.7s"/>
-      <path class="sig" d="M830 210L960 320" style="animation-delay:-2.3s"/>
-      <path class="sig" d="M960 175L1090 170" style="animation-delay:-.4s"/>
-      <path class="sig" d="M960 100L1090 250" style="animation-delay:-1.3s"/>
-      <path class="sig" d="M960 245L1090 170" style="animation-delay:-2s"/>
-      <path class="sig" d="M960 320L1090 250" style="animation-delay:-2.6s"/>
-    </g>
-    <g>
-      <circle class="halo" cx="830" cy="140" r="16" fill="#10B981"/>
-      <circle class="halo" cx="830" cy="210" r="16" fill="#10B981" style="animation-delay:-.8s"/>
-      <circle class="halo" cx="830" cy="280" r="16" fill="#10B981" style="animation-delay:-1.6s"/>
-      <circle class="halo" cx="960" cy="100" r="16" fill="#60A5FA" style="animation-delay:-.4s"/>
-      <circle class="halo" cx="960" cy="175" r="16" fill="#60A5FA" style="animation-delay:-1.2s"/>
-      <circle class="halo" cx="960" cy="245" r="16" fill="#60A5FA" style="animation-delay:-2s"/>
-      <circle class="halo" cx="960" cy="320" r="16" fill="#60A5FA" style="animation-delay:-.2s"/>
-      <circle class="halo" cx="1090" cy="170" r="18" fill="#F472B6" style="animation-delay:-1s"/>
-      <circle class="halo" cx="1090" cy="250" r="18" fill="#F472B6" style="animation-delay:-1.9s"/>
-    </g>
-    <g fill="#0B1020" stroke-width="3">
-      <circle cx="830" cy="140" r="9" stroke="#34D399"/><circle cx="830" cy="210" r="9" stroke="#34D399"/><circle cx="830" cy="280" r="9" stroke="#34D399"/>
-      <circle cx="960" cy="100" r="9" stroke="#60A5FA"/><circle cx="960" cy="175" r="9" stroke="#60A5FA"/><circle cx="960" cy="245" r="9" stroke="#60A5FA"/><circle cx="960" cy="320" r="9" stroke="#60A5FA"/>
-      <circle cx="1090" cy="170" r="11" stroke="#F472B6"/><circle cx="1090" cy="250" r="11" stroke="#F472B6"/>
-    </g>
-    <g class="m" font-size="14" fill="#94A3B8">
-      <text x="1120" y="175">class</text>
-      <text x="1120" y="255">action</text>
-    </g>
+  <rect x="60" y="112" width="190" height="24" fill="#A3E635"/>
+  <text x="70" y="129" class="m" font-size="13" font-weight="800" fill="#05070A">aspiring_ml_engineer</text>
+  <rect class="dash" x="60" y="136" width="420" height="176" fill="#A3E635" fill-opacity=".03" stroke="#A3E635" stroke-width="2" stroke-dasharray="12 4"/>
+  <g class="m" font-size="74" font-weight="800" letter-spacing="2">
+    <text class="gl" x="84" y="212" fill="#E879F9">AKSHAT</text><text class="gl" x="84" y="290" fill="#E879F9" style="animation-delay:.4s">SHAURYA</text>
+    <text x="80" y="210" fill="url(#nm)">AKSHAT</text><text x="80" y="288" fill="url(#nm)">SHAURYA</text>
   </g>
 
-  <!-- text block -->
-  <g class="s">
-    <g class="up">
-      <rect x="70" y="52" width="268" height="36" rx="18" fill="#34D399" fill-opacity=".1" stroke="#34D399" stroke-opacity=".45"/>
-      <circle class="live" cx="92" cy="70" r="5.5" fill="#34D399"/>
-      <text x="108" y="75.5" font-size="15" font-weight="600" fill="#6EE7B7">Aspiring AI / ML Engineer</text>
-    </g>
-    <text class="up" style="animation-delay:.15s" x="72" y="146" font-size="26" fill="#94A3B8">Hi there, I'm</text>
-    <text class="up" style="animation-delay:.3s" x="66" y="226" font-size="78" font-weight="800" letter-spacing="-1.5" fill="url(#name)">Akshat Shaurya</text>
-    <text class="up" style="animation-delay:.45s" x="72" y="274" font-size="24" font-weight="600" fill="#E2E8F0">AI / ML  <tspan fill="#10B981">•</tspan>  Computer Vision  <tspan fill="#60A5FA">•</tspan>  Python</text>
-    <text class="up" style="animation-delay:.6s" x="72" y="310" font-size="18" fill="#94A3B8">B.Tech CSE Student  <tspan fill="#F472B6">·</tspan>  Building Python &amp; AI Projects</text>
-    <g class="up" style="animation-delay:.75s" font-size="15" font-weight="600" text-anchor="middle">
-      <rect x="70" y="340" width="150" height="36" rx="18" fill="#10B981" fill-opacity=".14" stroke="#10B981" stroke-opacity=".5"/>
-      <text x="145" y="363" fill="#6EE7B7">Deep Learning</text>
-      <rect x="232" y="340" width="198" height="36" rx="18" fill="#60A5FA" fill-opacity=".1" stroke="#60A5FA" stroke-opacity=".45"/>
-      <text x="331" y="363" fill="#93C5FD">TensorFlow · OpenCV</text>
-      <rect x="442" y="340" width="252" height="36" rx="18" fill="#F472B6" fill-opacity=".1" stroke="#F472B6" stroke-opacity=".45"/>
-      <text x="568" y="363" fill="#F9A8D4">MLOps · GenAIOps on Azure</text>
-    </g>
-  </g>
+  <text x="60" y="360" class="m" font-size="22" font-weight="800" fill="#FFFFFF"><tspan fill="#A3E635">&gt;</tspan> AI / ML · COMPUTER VISION · PYTHON</text>
+  <rect class="bl" x="578" y="342" width="12" height="22" fill="#A3E635"/>
+  <text x="60" y="394" class="m" font-size="16" fill="#9CA3AF"><tspan fill="#A3E635">&gt;</tspan> B.Tech CSE student · building Python &amp; AI projects</text>
+    <rect x="60" y="420" width="129" height="30" fill="#A3E635" fill-opacity=".08" stroke="#A3E635" stroke-opacity=".8"/><text x="124.5" y="439.68" class="m" font-size="13" font-weight="700" fill="#A3E635" text-anchor="middle" letter-spacing=".5">DEEP LEARNING</text>
+    <rect x="201" y="420" width="176" height="30" fill="#E879F9" fill-opacity=".08" stroke="#E879F9" stroke-opacity=".8"/><text x="289" y="439.68" class="m" font-size="13" font-weight="700" fill="#E879F9" text-anchor="middle" letter-spacing=".5">TENSORFLOW · OPENCV</text>
+    <rect x="389" y="420" width="215" height="30" fill="#FACC15" fill-opacity=".08" stroke="#FACC15" stroke-opacity=".8"/><text x="496.5" y="439.68" class="m" font-size="13" font-weight="700" fill="#FACC15" text-anchor="middle" letter-spacing=".5">MLOPS · GENAIOPS · AZURE</text>
 
-  <rect x="1" y="1" width="1198" height="418" rx="25" fill="none" stroke="url(#frame)" stroke-width="2"/>
+  <g>
+    <circle class="rot" cx="930" cy="250" r="160" fill="none" stroke="#A3E635" stroke-opacity=".3" stroke-width="2" stroke-dasharray="2 9"/>
+    <circle class="rotr" cx="930" cy="250" r="128" fill="none" stroke="#E879F9" stroke-opacity=".45" stroke-width="3" stroke-dasharray="70 18"/>
+    <circle cx="930" cy="250" r="96" fill="none" stroke="#A3E635" stroke-opacity=".55" stroke-width="1.5"/>
+    <path class="rot" d="M930 172L997.5 211V289L930 328L862.5 289V211Z" fill="none" stroke="#A3E635" stroke-opacity=".4" stroke-width="1.5"/>
+    <circle class="pp" cx="930" cy="250" r="48" fill="url(#pupil)"/>
+    <circle cx="912" cy="232" r="9" fill="#FFFFFF" fill-opacity=".7"/>
+    <g stroke="#A3E635" stroke-opacity=".5" stroke-width="1.5"><path d="M930 60V120M930 380V440M740 250H800M1060 250H1120"/></g>
+  </g>
+  <g class="fl" fill="none" stroke-width="2">
+    <rect x="1040" y="96" width="76" height="50" stroke="#E879F9"/><rect x="1040" y="80" width="54" height="16" fill="#E879F9"/>
+    <rect x="770" y="350" width="70" height="46" stroke="#FACC15"/><rect x="770" y="334" width="52" height="16" fill="#FACC15"/>
+  </g>
+  <g class="fl m" font-size="10" font-weight="800" fill="#05070A"><text x="1045" y="92">model</text><text x="775" y="346">data</text></g>
 </svg>
