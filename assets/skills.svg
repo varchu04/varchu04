@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-label="Tech stack: AI/ML, deep learning frameworks, MLOps and cloud, programming, tools">
+  <style>
+    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .row text:not(.s):not(.m){font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif;font-size:16px;font-weight:600;text-anchor:middle}
+    .sweep{stroke-dasharray:90 1400;animation:sweep 4s linear infinite}
+    @keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+    .row{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .tile{animation:pulse 3s ease-in-out infinite}
+    @keyframes pulse{50%{fill-opacity:.55}}
+    .orb{animation:drift 12s ease-in-out infinite}
+    @keyframes drift{50%{transform:translate(-50px,40px)}}
+  </style>
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+    <linearGradient id="hl" x1="270" y1="0" x2="1196" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#10B981" stop-opacity=".7"/><stop offset=".6" stop-color="#3B82F6" stop-opacity=".35"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1A33"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
+    <radialGradient id="orb"><stop offset="0" stop-color="#10B981" stop-opacity=".22"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect x="2" y="76" width="1196" height="510" rx="22"/></clipPath>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#047857" flood-opacity=".25"/></filter>
+  </defs>
+
+  <text x="4" y="40" class="m" font-size="20" font-weight="700" fill="#10B981">04</text>
+  <text x="34" y="40" class="m" font-size="20" fill="#3B82F6">/</text>
+  <text x="58" y="42" class="s" font-size="31" font-weight="800" fill="url(#hg)">Tech Stack</text>
+  <line x1="270" y1="31" x2="1196" y2="31" stroke="url(#hl)" stroke-width="2"/>
+  <line class="sweep" x1="270" y1="31" x2="1196" y2="31" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+
+  <g filter="url(#sh)"><rect x="2" y="76" width="1196" height="510" rx="22" fill="url(#bg)"/></g>
+  <g clip-path="url(#clip)"><circle class="orb" cx="1050" cy="160" r="320" fill="url(#orb)"/></g>
+  <rect x="2" y="76" width="1196" height="510" rx="22" fill="none" stroke="url(#frame)" stroke-width="1.5" stroke-opacity=".8"/>
+  <line x1="330" y1="96" x2="330" y2="566" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.00s">
+    <rect class="tile" x="30" y="129" width="52" height="52" rx="14" fill="#10B981" style="animation-delay:-0.0s"/>
+    <path d="M56 142.0l3.5 9.5 9.5 3.5-9.5 3.5-3.5 9.5-3.5-9.5-9.5-3.5 9.5-3.5z" fill="#fff"/>
+    <text x="100" y="152" class="s" font-size="19" font-weight="700" fill="#F1F5F9">AI / ML</text>
+    <text x="100" y="175" class="m" font-size="13" fill="#64748B">models · vision</text>
+    <rect x="360" y="114" width="186" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="453" y="138" fill="#6EE7B7">Machine Learning</text>
+    <rect x="556" y="114" width="158" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="635" y="138" fill="#6EE7B7">Deep Learning</text>
+    <rect x="724" y="114" width="175" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="812" y="138" fill="#6EE7B7">Computer Vision</text>
+    <rect x="909" y="114" width="65" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="941" y="138" fill="#6EE7B7">CNN</text>
+    <rect x="360" y="160" width="208" height="36" rx="10" fill="#10B981" fill-opacity=".12" stroke="#10B981" stroke-opacity=".55"/><text x="464" y="184" fill="#6EE7B7">Image Classification</text>
+  </g>
+  <line x1="30" y1="214" x2="1170" y2="214" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.12s">
+    <rect class="tile" x="30" y="232" width="52" height="52" rx="14" fill="#F472B6" style="animation-delay:-0.5s"/>
+    <g fill="#fff"><rect x="46" y="259.0" width="5" height="10" rx="1.5"/><rect x="53.5" y="253.0" width="5" height="16" rx="1.5"/><rect x="61" y="247.0" width="5" height="22" rx="1.5"/></g>
+    <text x="100" y="255" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Frameworks</text>
+    <text x="100" y="278" class="m" font-size="13" fill="#64748B">libraries I build with</text>
+    <rect x="360" y="240" width="128" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="424" y="264" fill="#F9A8D4">TensorFlow</text>
+    <rect x="498" y="240" width="77" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="536" y="264" fill="#F9A8D4">Keras</text>
+    <rect x="585" y="240" width="97" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="634" y="264" fill="#F9A8D4">OpenCV</text>
+    <rect x="692" y="240" width="90" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="737" y="264" fill="#F9A8D4">NumPy</text>
+    <rect x="792" y="240" width="118" height="36" rx="10" fill="#F472B6" fill-opacity=".12" stroke="#F472B6" stroke-opacity=".55"/><text x="851" y="264" fill="#F9A8D4">Matplotlib</text>
+  </g>
+  <line x1="30" y1="302" x2="1170" y2="302" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.24s">
+    <rect class="tile" x="30" y="320" width="52" height="52" rx="14" fill="#3B82F6" style="animation-delay:-1.0s"/>
+    <path d="M48 353.0h14a6 6 0 0 0 0-12 8.5 8.5 0 0 0-16.4-1.8A6 6 0 0 0 48 353.0z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
+    <text x="100" y="343" class="s" font-size="19" font-weight="700" fill="#F1F5F9">MLOps &amp; Cloud</text>
+    <text x="100" y="366" class="m" font-size="13" fill="#64748B">train · deploy · operate</text>
+    <rect x="360" y="328" width="168" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="444" y="352" fill="#93C5FD">Microsoft Azure</text>
+    <rect x="538" y="328" width="110" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="593" y="352" fill="#93C5FD">Azure ML</text>
+    <rect x="658" y="328" width="86" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="701" y="352" fill="#93C5FD">MLOps</text>
+    <rect x="754" y="328" width="114" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="811" y="352" fill="#93C5FD">GenAIOps</text>
+    <rect x="878" y="328" width="75" height="36" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/><text x="916" y="352" fill="#93C5FD">Bicep</text>
+  </g>
+  <line x1="30" y1="390" x2="1170" y2="390" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.36s">
+    <rect class="tile" x="30" y="408" width="52" height="52" rx="14" fill="#FBBF24" style="animation-delay:-1.5s"/>
+    <path d="M50 426.0l-7 8 7 8M62 426.0l7 8-7 8M58.5 425.0l-5 18" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="100" y="431" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Programming</text>
+    <text x="100" y="454" class="m" font-size="13" fill="#64748B">core skills</text>
+    <rect x="360" y="416" width="90" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="405" y="440" fill="#FCD34D">Python</text>
+    <rect x="460" y="416" width="65" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="492" y="440" fill="#FCD34D">OOP</text>
+    <rect x="535" y="416" width="145" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="607" y="440" fill="#FCD34D">File Handling</text>
+    <rect x="690" y="416" width="170" height="36" rx="10" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".55"/><text x="775" y="440" fill="#FCD34D">Input Validation</text>
+  </g>
+  <line x1="30" y1="478" x2="1170" y2="478" stroke="#1C2347"/>
+  <g class="row" style="animation-delay:0.48s">
+    <rect class="tile" x="30" y="496" width="52" height="52" rx="14" fill="#60A5FA" style="animation-delay:-2.0s"/>
+    <g fill="none" stroke="#fff" stroke-width="2.4"><rect x="45" y="511.0" width="22" height="9" rx="2.5"/><rect x="45" y="524.0" width="22" height="9" rx="2.5"/></g>
+    <text x="100" y="519" class="s" font-size="19" font-weight="700" fill="#F1F5F9">Tools</text>
+    <text x="100" y="542" class="m" font-size="13" fill="#64748B">workspace</text>
+    <rect x="360" y="504" width="145" height="36" rx="10" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".55"/><text x="432" y="528" fill="#BFDBFE">Google Colab</text>
+    <rect x="515" y="504" width="184" height="36" rx="10" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".55"/><text x="607" y="528" fill="#BFDBFE">Jupyter Notebook</text>
+    <rect x="709" y="504" width="52" height="36" rx="10" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".55"/><text x="735" y="528" fill="#BFDBFE">Git</text>
+    <rect x="772" y="504" width="89" height="36" rx="10" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".55"/><text x="816" y="528" fill="#BFDBFE">GitHub</text>
+  </g>
+</svg>
