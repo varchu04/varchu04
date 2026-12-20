@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Thanks for stopping by">
+  <style>
+    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .w1{animation:wave 9s linear infinite}
+    .w2{animation:wave 6.5s linear infinite}
+    .w3{animation:wave 12s linear infinite}
+    @keyframes wave{from{transform:translateX(0)}to{transform:translateX(-600px)}}
+    .float{animation:float 4s ease-in-out infinite}
+    @keyframes float{50%{transform:translateY(-6px)}}
+    .tw{animation:tw 2.4s ease-in-out infinite}
+    @keyframes tw{50%{opacity:.15}}
+  </style>
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#10B981"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#047857"/><stop offset=".5" stop-color="#2563EB"/><stop offset="1" stop-color="#047857"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="240" rx="0"/></clipPath>
+  </defs>
+  <g class="float" text-anchor="middle">
+    <text x="600" y="52" class="s" font-size="32" font-weight="800" fill="url(#t)">Thanks for stopping by!</text>
+    <text x="600" y="86" class="m" font-size="16" fill="#059669" letter-spacing="1">Learn  ·  Build  ·  Train  ·  Deploy</text>
+  </g>
+  <g fill="#34D399">
+    <circle class="tw" cx="330" cy="40" r="3"/><circle class="tw" cx="870" cy="30" r="2.5" style="animation-delay:-.8s"/>
+    <circle class="tw" cx="280" cy="88" r="2" fill="#60A5FA" style="animation-delay:-1.4s"/><circle class="tw" cx="930" cy="80" r="3" fill="#F472B6" style="animation-delay:-.4s"/>
+  </g>
+  <g clip-path="url(#clip)">
+    <path class="w1" fill="#10B981" fill-opacity=".35" d="M0 150Q150 115 300 150T600 150T900 150T1200 150T1500 150T1800 150T2100 150T2400 150V240H0z"/>
+    <path class="w2" fill="#3B82F6" fill-opacity=".35" d="M0 170Q150 200 300 170T600 170T900 170T1200 170T1500 170T1800 170T2100 170T2400 170V240H0z"/>
+    <path class="w3" fill="url(#front)" d="M0 190Q150 168 300 190T600 190T900 190T1200 190T1500 190T1800 190T2100 190T2400 190V240H0z"/>
+  </g>
+</svg>
