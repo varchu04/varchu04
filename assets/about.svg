@@ -1,87 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-label="About Akshat Shaurya">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="About Akshat Shaurya: model card">
   <style>
-    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
     .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
-    .k{fill:#F472B6}.c{fill:#60A5FA}.f{fill:#34D399}.a{fill:#E2E8F0}.p{fill:#94A3B8}.q{fill:#86EFAC}.g{fill:#64748B;font-style:italic}
-    .sweep{stroke-dasharray:90 1400;animation:sweep 4s linear infinite}
-    @keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
-    .cur{animation:blink 1s steps(1) infinite}
-    @keyframes blink{50%{opacity:0}}
-    .glow{animation:glow 3s ease-in-out infinite}
-    @keyframes glow{50%{opacity:.35}}
+    .bl{animation:bl 1.2s steps(1) infinite}
+    @keyframes bl{50%{opacity:0}}
+    .cn{animation:cn 2.4s ease-in-out infinite}
+    @keyframes cn{50%{opacity:.35}}
+    .sw{stroke-dasharray:120 2000;animation:sw 5s linear infinite}
+    @keyframes sw{from{stroke-dashoffset:1300}to{stroke-dashoffset:0}}
+    .in{animation:in .7s ease-out both}
+    @keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+    .gl{animation:gl 3.2s steps(1) infinite}
+    @keyframes gl{0%,90%{opacity:0;transform:none}91%{opacity:.85;transform:translate(5px,-2px)}93%{opacity:.85;transform:translate(-4px,2px)}95%{opacity:.6;transform:translate(3px,0)}97%,100%{opacity:0;transform:none}}
+    .draw{stroke-dasharray:420;animation:draw 5s ease-in-out infinite}
+    @keyframes draw{0%{stroke-dashoffset:420}60%,100%{stroke-dashoffset:0}}
   </style>
   <defs>
-    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#10B981"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
-    <linearGradient id="hl" x1="245" y1="0" x2="1196" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#10B981" stop-opacity=".7"/><stop offset=".6" stop-color="#3B82F6" stop-opacity=".35"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient>
-    <linearGradient id="wb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10B981" stop-opacity=".8"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#60A5FA" stop-opacity=".6"/></linearGradient>
-    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#047857" flood-opacity=".28"/></filter>
-    <clipPath id="l1"><rect x="70" y="146" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.2;1" dur="0.9s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l2"><rect x="70" y="177" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.55;1" dur="1.25s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l3"><rect x="70" y="208" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.66;1" dur="1.6s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l4"><rect x="70" y="239" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.73;1" dur="1.95s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l5"><rect x="70" y="270" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.78;1" dur="2.3s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l6"><rect x="70" y="301" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.81;1" dur="2.65s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l7"><rect x="70" y="332" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.83;1" dur="3s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l8"><rect x="70" y="363" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.85;1" dur="3.35s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l9"><rect x="70" y="394" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.87;1" dur="3.7s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l10"><rect x="70" y="425" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.88;1" dur="4.05s" fill="freeze"/></rect></clipPath>
-    <clipPath id="l12"><rect x="70" y="487" height="32" width="1000"><animate attributeName="width" values="0;0;1000" keyTimes="0;.9;1" dur="4.6s" fill="freeze"/></rect></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A3E635" stroke-opacity=".06"/></pattern>
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A3E635" stop-opacity="0"/><stop offset="1" stop-color="#A3E635" stop-opacity=".1"/></linearGradient>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#05070A" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity=".6"/></radialGradient>
+    <clipPath id="pc"><rect width="1200" height="540" rx="6"/></clipPath>
   </defs>
-
-  <!-- section heading -->
-  <g>
-    <text x="4" y="40" class="m" font-size="20" font-weight="700" fill="#10B981">01</text>
-    <text x="34" y="40" class="m" font-size="20" fill="#3B82F6">/</text>
-    <text x="58" y="42" class="s" font-size="31" font-weight="800" fill="url(#hg)">About Me</text>
-    <line x1="245" y1="31" x2="1196" y2="31" stroke="url(#hl)" stroke-width="2"/>
-    <line class="sweep" x1="245" y1="31" x2="1196" y2="31" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  <rect width="1200" height="540" rx="6" fill="#05070A"/>
+  <g clip-path="url(#pc)">
+    <rect width="1200" height="540" fill="url(#grid)"/>
+    <rect y="-90" width="1200" height="90" fill="url(#scanG)"><animateTransform attributeName="transform" type="translate" values="0 0;0 630" dur="6s" repeatCount="indefinite"/></rect>
+    <rect width="1200" height="540" fill="url(#vig)"/>
   </g>
-
-  <!-- editor window -->
-  <g filter="url(#sh)">
-    <rect x="2" y="76" width="1196" height="466" rx="18" fill="#0D1224"/>
+  <rect x=".75" y=".75" width="1198.5" height="538.5" rx="6" fill="none" stroke="#1F2A22" stroke-width="1.5"/>
+  <g class="cn" fill="none" stroke="#A3E635" stroke-width="3" stroke-linecap="square">
+    <path d="M12 40V12H40"/><path d="M1160 12H1188V40"/><path d="M12 500V528H40"/><path d="M1160 528H1188V500"/>
   </g>
-  <path d="M2 94a18 18 0 0 1 18-18h1160a18 18 0 0 1 18 18v28H2z" fill="#121838"/>
-  <rect x="2" y="76" width="1196" height="466" rx="18" fill="none" stroke="url(#wb)" stroke-width="1.5"/>
-  <circle cx="30" cy="99" r="6.5" fill="#FF5F57"/><circle cx="52" cy="99" r="6.5" fill="#FEBC2E"/><circle cx="74" cy="99" r="6.5" fill="#28C840"/>
-  <path d="M104 122v-28a8 8 0 0 1 8-8h160a8 8 0 0 1 8 8v28z" fill="#0D1224"/>
-  <rect x="104" y="119" width="176" height="3" fill="#10B981"/>
-  <circle cx="124" cy="105" r="6" fill="#60A5FA"/>
-  <text x="138" y="110" class="m" font-size="15" fill="#E2E8F0">about_me.py</text>
-  <text x="1176" y="110" class="m" font-size="14" fill="#64748B" text-anchor="end">~/varchu04</text>
-
-  <!-- line numbers -->
-  <g class="m" font-size="16" fill="#3B4470" text-anchor="end">
-    <text x="48" y="168">1</text><text x="48" y="199">2</text><text x="48" y="230">3</text><text x="48" y="261">4</text><text x="48" y="292">5</text><text x="48" y="323">6</text><text x="48" y="354">7</text><text x="48" y="385">8</text><text x="48" y="416">9</text><text x="48" y="447">10</text><text x="48" y="478">11</text><text x="48" y="509">12</text>
+  <text x="40" y="53" class="m" font-size="16" font-weight="700" fill="#A3E635">[ 01 ]</text>
+  <text x="122" y="54" class="m" font-size="26" font-weight="800" fill="#FFFFFF" letter-spacing="1">ABOUT_ME</text>
+  <circle class="bl" cx="1035" cy="48" r="4.5" fill="#A3E635"/>
+  <text x="1160" y="53" class="m" font-size="13" fill="#9CA3AF" text-anchor="end" letter-spacing="1">model_card.json</text>
+  <line x1="40" y1="76" x2="1160" y2="76" stroke="#1F2A22" stroke-width="1.5"/>
+  <line class="sw" x1="40" y1="76" x2="1160" y2="76" stroke="#A3E635" stroke-width="2"/>
+  <g class="in" style="animation-delay:0.00s">
+    <text x="60" y="128" class="m" font-size="16" fill="#A3E635">model_name</text>
+    <text x="250" y="128" class="m" font-size="16" fill="#6B7280">:</text>
+    <text x="276" y="128" class="m" font-size="18" font-weight="700" fill="#E5E7EB">akshat_shaurya</text>
+    <line x1="60" y1="145" x2="740" y2="145" stroke="#1F2A22" stroke-dasharray="3 5"/>
   </g>
-  <rect x="62" y="146" width="1" height="380" fill="#232B55"/>
-
-  <!-- code -->
-  <g class="m" font-size="20">
-    <text x="78" y="168" clip-path="url(#l1)"><tspan class="k">class</tspan><tspan x="150.2" class="c">AkshatShaurya</tspan><tspan class="p">(</tspan><tspan class="c">Engineer</tspan><tspan class="p">):</tspan></text>
-    <text x="126.2" y="199" clip-path="url(#l2)"><tspan class="k">def</tspan><tspan x="174.3" class="c">__init__</tspan><tspan class="p">(</tspan><tspan class="f">self</tspan><tspan class="p">):</tspan></text>
-    <text x="174" y="230" clip-path="url(#l3)"><tspan class="f">self</tspan><tspan class="p">.</tspan><tspan class="a">role</tspan><tspan x="354.9" class="p">=</tspan><tspan x="379.0"><tspan class="q">"Aspiring AI / ML Engineer"</tspan></tspan></text>
-    <text x="174" y="261" clip-path="url(#l4)"><tspan class="f">self</tspan><tspan class="p">.</tspan><tspan class="a">education</tspan><tspan x="354.9" class="p">=</tspan><tspan x="379.0"><tspan class="q">"B.Tech, Computer Science &amp; Engineering"</tspan></tspan></text>
-    <text x="174" y="292" clip-path="url(#l5)"><tspan class="f">self</tspan><tspan class="p">.</tspan><tspan class="a">building</tspan><tspan x="354.9" class="p">=</tspan><tspan x="379.0"><tspan class="q">"Smart Waste Detection &amp; Monitoring"</tspan></tspan></text>
-    <text x="174" y="323" clip-path="url(#l6)"><tspan class="f">self</tspan><tspan class="p">.</tspan><tspan class="a">focus</tspan><tspan x="354.9" class="p">=</tspan><tspan x="379.0"><tspan class="p">[</tspan><tspan class="q">"AI/ML"</tspan><tspan class="p">, </tspan><tspan class="q">"Deep Learning"</tspan><tspan class="p">, </tspan><tspan class="q">"Computer Vision"</tspan><tspan class="p">]</tspan></tspan></text>
-    <text x="174" y="354" clip-path="url(#l7)"><tspan class="f">self</tspan><tspan class="p">.</tspan><tspan class="a">stack</tspan><tspan x="354.9" class="p">=</tspan><tspan x="379.0"><tspan class="p">[</tspan><tspan class="q">"Python"</tspan><tspan class="p">, </tspan><tspan class="q">"TensorFlow"</tspan><tspan class="p">, </tspan><tspan class="q">"Keras"</tspan><tspan class="p">, </tspan><tspan class="q">"OpenCV"</tspan><tspan class="p">]</tspan></tspan></text>
-    <text x="174" y="385" clip-path="url(#l8)"><tspan class="f">self</tspan><tspan class="p">.</tspan><tspan class="a">exploring</tspan><tspan x="354.9" class="p">=</tspan><tspan x="379.0"><tspan class="p">[</tspan><tspan class="q">"MLOps"</tspan><tspan class="p">, </tspan><tspan class="q">"GenAIOps"</tspan><tspan class="p">, </tspan><tspan class="q">"Azure ML"</tspan><tspan class="p">]</tspan></tspan></text>
-    <text x="174" y="416" clip-path="url(#l9)"><tspan class="f">self</tspan><tspan class="p">.</tspan><tspan class="a">workspace</tspan><tspan x="354.9" class="p">=</tspan><tspan x="379.0"><tspan class="p">[</tspan><tspan class="q">"Google Colab"</tspan><tspan class="p">, </tspan><tspan class="q">"Jupyter"</tspan><tspan class="p">, </tspan><tspan class="q">"GitHub"</tspan><tspan class="p">]</tspan></tspan></text>
-    <text x="174" y="447" clip-path="url(#l10)"><tspan class="f">self</tspan><tspan class="p">.</tspan><tspan class="a">motto</tspan><tspan x="354.9" class="p">=</tspan><tspan x="379.0"><tspan class="q">"Learn -&gt; Build -&gt; Train -&gt; Deploy"</tspan></tspan></text>
-    <text x="78" y="509" clip-path="url(#l12)"><tspan class="a">me</tspan><tspan x="114.1" class="p">=</tspan><tspan x="138.2" class="c">AkshatShaurya</tspan><tspan class="p">()</tspan><tspan x="342.9" class="g"># building Python &amp; AI projects</tspan></text>
+  <g class="in" style="animation-delay:0.12s">
+    <text x="60" y="174" class="m" font-size="16" fill="#A3E635">role</text>
+    <text x="250" y="174" class="m" font-size="16" fill="#6B7280">:</text>
+    <text x="276" y="174" class="m" font-size="18" font-weight="700" fill="#E5E7EB">aspiring AI / ML engineer</text>
+    <line x1="60" y1="191" x2="740" y2="191" stroke="#1F2A22" stroke-dasharray="3 5"/>
   </g>
-  <rect class="cur" x="744.2" y="491" width="11" height="23" fill="#60A5FA"/>
-
-  <!-- minimap -->
-  <g fill="#10B981" class="glow">
-    <rect x="1110" y="146" width="40" height="4" rx="2" fill-opacity=".45"/><rect x="1116" y="156" width="30" height="4" rx="2" fill-opacity=".3"/>
-    <rect x="1122" y="166" width="44" height="4" rx="2" fill="#60A5FA" fill-opacity=".3"/><rect x="1122" y="176" width="52" height="4" rx="2" fill="#86EFAC" fill-opacity=".3"/>
-    <rect x="1122" y="186" width="56" height="4" rx="2" fill="#86EFAC" fill-opacity=".3"/><rect x="1122" y="196" width="50" height="4" rx="2" fill="#86EFAC" fill-opacity=".3"/>
-    <rect x="1122" y="206" width="54" height="4" rx="2" fill="#86EFAC" fill-opacity=".3"/><rect x="1122" y="216" width="56" height="4" rx="2" fill="#86EFAC" fill-opacity=".3"/>
-    <rect x="1122" y="226" width="50" height="4" rx="2" fill="#86EFAC" fill-opacity=".3"/><rect x="1122" y="236" width="40" height="4" rx="2" fill="#86EFAC" fill-opacity=".3"/>
-    <rect x="1110" y="252" width="46" height="4" rx="2" fill="#F472B6" fill-opacity=".3"/>
-    <rect x="1104" y="140" width="76" height="120" rx="4" fill="#FFFFFF" fill-opacity=".03"/>
+  <g class="in" style="animation-delay:0.24s">
+    <text x="60" y="220" class="m" font-size="16" fill="#A3E635">education</text>
+    <text x="250" y="220" class="m" font-size="16" fill="#6B7280">:</text>
+    <text x="276" y="220" class="m" font-size="18" font-weight="700" fill="#E5E7EB">B.Tech, Computer Science &amp; Engineering</text>
+    <line x1="60" y1="237" x2="740" y2="237" stroke="#1F2A22" stroke-dasharray="3 5"/>
   </g>
-  <rect x="1186" y="140" width="4" height="380" rx="2" fill="#FFFFFF" fill-opacity=".04"/>
-  <rect x="1186" y="140" width="4" height="150" rx="2" fill="#10B981" fill-opacity=".35"/>
+  <g class="in" style="animation-delay:0.36s">
+    <text x="60" y="266" class="m" font-size="16" fill="#A3E635">current_task</text>
+    <text x="250" y="266" class="m" font-size="16" fill="#6B7280">:</text>
+    <text x="276" y="266" class="m" font-size="18" font-weight="700" fill="#E5E7EB">smart waste detection &amp; monitoring</text>
+    <line x1="60" y1="283" x2="740" y2="283" stroke="#1F2A22" stroke-dasharray="3 5"/>
+  </g>
+  <g class="in" style="animation-delay:0.48s">
+    <text x="60" y="312" class="m" font-size="16" fill="#A3E635">frameworks</text>
+    <text x="250" y="312" class="m" font-size="16" fill="#6B7280">:</text>
+    <text x="276" y="312" class="m" font-size="18" font-weight="700" fill="#E5E7EB">Python · TensorFlow · Keras · OpenCV</text>
+    <line x1="60" y1="329" x2="740" y2="329" stroke="#1F2A22" stroke-dasharray="3 5"/>
+  </g>
+  <g class="in" style="animation-delay:0.60s">
+    <text x="60" y="358" class="m" font-size="16" fill="#A3E635">exploring</text>
+    <text x="250" y="358" class="m" font-size="16" fill="#6B7280">:</text>
+    <text x="276" y="358" class="m" font-size="18" font-weight="700" fill="#E5E7EB">MLOps · GenAIOps · Azure ML</text>
+    <line x1="60" y1="375" x2="740" y2="375" stroke="#1F2A22" stroke-dasharray="3 5"/>
+  </g>
+  <g class="in" style="animation-delay:0.72s">
+    <text x="60" y="404" class="m" font-size="16" fill="#A3E635">environment</text>
+    <text x="250" y="404" class="m" font-size="16" fill="#6B7280">:</text>
+    <text x="276" y="404" class="m" font-size="18" font-weight="700" fill="#E5E7EB">Google Colab · Jupyter · GitHub</text>
+    <line x1="60" y1="421" x2="740" y2="421" stroke="#1F2A22" stroke-dasharray="3 5"/>
+  </g>
+  <g class="in" style="animation-delay:0.84s">
+    <text x="60" y="450" class="m" font-size="16" fill="#A3E635">objective</text>
+    <text x="250" y="450" class="m" font-size="16" fill="#6B7280">:</text>
+    <text x="276" y="450" class="m" font-size="18" font-weight="700" fill="#E5E7EB">learn → build → train → deploy</text>
+    <line x1="60" y1="467" x2="740" y2="467" stroke="#1F2A22" stroke-dasharray="3 5"/>
+  </g>
+  <rect x="790" y="104" width="370" height="290" fill="#070B09" stroke="#1F2A22" stroke-width="1.5"/>
+  <text x="810" y="132" class="m" font-size="13" fill="#9CA3AF" letter-spacing="1">TRAINING_LOG</text>
+  <circle class="bl" cx="1138" cy="127" r="4.5" fill="#A3E635"/>
+  <g fill="none" stroke="#1F2A22" stroke-width="1"><path d="M820 160V350H1140"/><path d="M820 208H1140M820 256H1140M820 304H1140" stroke-dasharray="2 6"/></g>
+  <polyline class="draw" points="826,172 866,212 906,242 946,264 986,282 1026,294 1066,302 1106,308 1138,311" fill="none" stroke="#A3E635" stroke-width="3" stroke-linejoin="round"/>
+  <polyline class="draw" points="826,338 866,306 906,278 946,256 986,240 1026,228 1066,220 1106,214 1138,211" fill="none" stroke="#E879F9" stroke-width="3" stroke-linejoin="round" style="animation-delay:.4s"/>
+  <g class="m" font-size="13"><rect x="820" y="366" width="14" height="4" fill="#A3E635"/><text x="842" y="372" fill="#D9F99D">loss</text><rect x="900" y="366" width="14" height="4" fill="#E879F9"/><text x="922" y="372" fill="#F5D0FE">skill</text></g>
+  <text x="790" y="430" class="m" font-size="13" fill="#9CA3AF" letter-spacing="1">EPOCH  ∞</text>
+  <rect x="790" y="442" width="370" height="10" fill="#1F2A22"/>
+  <rect x="790" y="442" width="370" height="10" fill="#A3E635"><animate attributeName="width" values="0;370" dur="4s" repeatCount="indefinite"/></rect>
+  <text x="790" y="480" class="m" font-size="13" fill="#6B7280">// never stops learning</text>
 </svg>
